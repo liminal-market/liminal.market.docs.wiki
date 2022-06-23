@@ -21,5 +21,5 @@ This is a quick start on how to use Liminal.market
 7. Click "Execute trade"
     - You now need to confirm the trade in your wallet. You might have to confirm two times. 
 
-## Congratulation you have just bought your first shares.
+## Congratulation you have just bought your first stocks through liminal.market.
 
