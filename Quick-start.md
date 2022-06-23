@@ -2,7 +2,8 @@ This is a quick start on how to use Liminal.market
 
 1. You need to have a wallet to use Liminal.market. If you don't have a wallet, check out the [wallet guide.](https://github.com/liminal-market/liminal.market.docs/wiki/Wallet-guide) 
 2. Go to [app.liminal.market](https://app.liminal.market), click the "Connect wallet" button, and 2 actions will happen
-    - You will be asked to connect the wallet and you need to confirm
+    - **Note:**  If you are using mobile app, you need to open the mobile app on your phone
+    - You will be asked to connect the wallet and you need to confirm.
     - You will be asked to log in through your wallet. You need to confirm
 3. On the big banner at the top of the page, you will see a button, "Finish KYC".
     - Click "Finish KYC" this will get you through the KYC process. This is a fake KYC, you don't need to fill this out correctly
